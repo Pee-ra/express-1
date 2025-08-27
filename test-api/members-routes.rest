@@ -1,0 +1,32 @@
+#POST request to add new members
+POST http://localhost:3000/members
+Content-Type: application/json   
+# รูปแบบของข้อมูลที่ส่งไป
+
+#ข้อมูลที่ส่งไป
+{
+    "name": "Elong",
+    "lastname": "Ma",
+    "position": "CEO of testo"
+
+}
+
+### get request to get(read) members
+
+GET http://localhost:3000/
+
+
+### DELETE request
+
+DELETE http://localhost:3000/members/1
+
+### put request
+PUT http://localhost:3000/members/1
+Content-Type: application/json
+
+    {
+    "name": "Elon",
+    "lastname": "Moose",
+    "position": "CEO in Testo"
+
+}
